@@ -346,6 +346,7 @@
     }
 
     .blog__post {
+        position: relative;
         background-color: #f0f0f0;
         border: 2px dashed rgb(57, 179, 213);
         border-radius: 10px;
@@ -366,6 +367,24 @@
         font-size: 24px;
         color: black;
         margin-bottom: 8px;
+    }
+
+    .blog__post-title a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    /* Extend the headline link across the card for pointer and touch users. */
+    .blog__post-title a::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+    }
+
+    .blog__post-title a:focus-visible {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+        text-decoration: underline;
     }
 
     .blog__post-date {

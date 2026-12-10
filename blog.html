@@ -115,14 +115,16 @@
         function createBlogCard(post) {
             const article = document.createElement('article');
             article.className = 'blog__post';
-            article.style.cursor = 'pointer';
-            article.addEventListener('click', () => {
-                window.open(post.URL, '_blank', 'noopener,noreferrer');
-            });
 
             const title = document.createElement('h2');
             title.className = 'blog__post-title';
-            title.textContent = decodeEntities(post.title);
+
+            const link = document.createElement('a');
+            link.href = post.URL;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            link.textContent = decodeEntities(post.title);
+            title.appendChild(link);
 
             const date = document.createElement('p');
             date.className = 'blog__post-date';
