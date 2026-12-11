@@ -31,6 +31,7 @@ Vanilla HTML, CSS, and JavaScript. No build step, no framework, no bundler. Stat
 
 ## Featured projects (in portfolio.html order)
 
+- [AutoLab: Running, Using and Verifying Local Coding Agents](https://github.com/zacangemi/auto-lab) — a working prototype that runs local coding agents and verifies their private GitHub milestones.
 - [Tuning Qwen and DeepSeek on Three RTX 3090s](https://github.com/zacangemi/three-3090-inference-recipes) — Qwen and DeepSeek prefill, decode and expert placement through a 262,144-token context.
 - [Adding a Third RTX 3090 to My AI Cluster](https://github.com/zacangemi/local-llm-infrastructure-v3) — purchasing, fitting and qualifying the third GPU.
 - [`owning-your-agent-part-2`](https://github.com/zacangemi/owning-your-agent-part-2) — Module 2: Qwen3.8-27B-FP8 inference research and a private Hermes/WHOOP morning agent on dual RTX 3090s. **Shipped.**
