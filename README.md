@@ -32,7 +32,7 @@ Vanilla HTML, CSS, and JavaScript. No build step, no framework, no bundler. Stat
 ## Featured projects (in portfolio.html order)
 
 - [Tuning Qwen and DeepSeek on Three RTX 3090s](https://github.com/zacangemi/three-3090-inference-recipes) — Qwen and DeepSeek prefill, decode and expert placement through a 262,144-token context.
-- [Three RTX 3090s in a Closed Workstation](https://github.com/zacangemi/local-llm-infrastructure-v3) — purchasing, fitting and qualifying the third GPU.
+- [Adding a Third RTX 3090 to My AI Cluster](https://github.com/zacangemi/local-llm-infrastructure-v3) — purchasing, fitting and qualifying the third GPU.
 - [`owning-your-agent-part-2`](https://github.com/zacangemi/owning-your-agent-part-2) — Module 2: Qwen3.8-27B-FP8 inference research and a private Hermes/WHOOP morning agent on dual RTX 3090s. **Shipped.**
 - [`local-llm-inference-lab`](https://github.com/zacangemi/local-llm-inference-lab) — **Go Big or Go Home, Part 3 — The Inference Lab: Multi-Model Benchmarking with vLLM, llama.cpp, and Agentic Workflows**: reproducible performance, context-scaling, multimodal, and agentic evaluation on the V2 server. **Research in progress.**
 - [`local-llm-infrastructure-v2-commissioning`](https://github.com/zacangemi/local-llm-infrastructure-v2-commissioning) — **Go Big or Go Home, Part 2 — Commissioning the New Threadripper PRO AI Cluster**: evidence-led CPU, memory, GPU, VRAM, NCCL, thermal, networking, and recovery validation. **Publication in progress.**
